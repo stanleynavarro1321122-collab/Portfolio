@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stanley Carl Navarro | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Stanley Carl Navarro, IT student web developer."
+    />
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+
+  <body class="loading">
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader" aria-label="Loading">
+      <div class="loader-logo">
+        <img class="ghost" src="images/logo.png" alt="" />
+        <img
+          class="fill"
+          id="logoFill"
+          src="images/logo.png"
+          alt="STNLY logo"
+        />
+      </div>
+      <div class="loader-bar"><span id="loaderBar"></span></div>
+      <p class="loader-pct"><span id="loaderPct">0</span>%</p>
+    </div>
+
+    <div class="bg" aria-hidden="true">
+      <span class="orb o1"></span><span class="orb o2"></span
+      ><span class="orb o3"></span>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="nav glass" id="nav">
+      <span class="nav-shine" aria-hidden="true"></span>
+      <a href="#home" class="logo" aria-label="STNLY home"
+        ><img src="images/logo.png" alt="" />STNLY</a
+      >
+      <nav id="menu" aria-label="Main">
+        <a href="#home">Home</a><a href="#about">About</a
+        ><a href="#education">Education</a> <a href="#skills">Skills</a
+        ><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="icon-btn" id="themeBtn" aria-label="Switch to light mode">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+      <button
+        class="burger icon-btn"
+        id="burger"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section id="home" class="hero hero-reference">
+        <div class="hero-text reveal">
+          <h1 class="hero-title">
+            <span class="hello">Hi I am</span>
+            <span class="name"
+              ><span class="o">Stanley Carl</span> <br />Navarro</span
+            >
+          </h1>
+          <p class="nick">Tan</p>
+          <p
+            class="type"
+            aria-label="Web Developer, Front-End Developer, Creative Designer, Graphic Designer, Photo Editor, Video Editor,IT Professional, UI/UX Enthusiast"
+          >
+            <span id="typed" aria-hidden="true">Full-Stack Engineer</span
+            ><span class="caret" aria-hidden="true">|</span>
+          </p>
+
+          <div
+            class="hero-social"
+            id="heroSocial"
+            aria-label="Social links"
+          ></div>
+
+          <div class="btns">
+            <a href="#projects" class="btn primary">View My Project</a>
+            <a href="#contact" class="btn cv-btn"
+              >Contact Me
+              <i class="fa-solid fa-arrow-down" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="hero-img reveal">
+          <div class="card-frame float">
+            <span class="outline" aria-hidden="true"></span>
+            <div class="frame hero-photo tilt">
+              <img src="images/reference.png" alt="Stanley Carl Navarro" />
+            </div>
+            <span class="accent-top" aria-hidden="true"></span>
+            <span class="accent-side" aria-hidden="true"></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span class="ring" aria-hidden="true"></span>
+            <div class="tag">
+              <i class="fa-solid fa-code" aria-hidden="true"></i
+              ><span>Full-Stack Engineer</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <h2 class="reveal">About Me</h2>
+        <div class="two">
+          <div class="frame glass portrait reveal tilt">
+            <img
+              src="images/second.jpg"
+              alt="Stanley Carl Navarro standing in a lit garden path at night"
+            />
+          </div>
+          <div class="stack">
+            <article class="card glass reveal">
+              <h3><i class="fa-solid fa-hand"></i> Hello there</h3>
+              <p>
+                I'm Stanley, a student taking up Information Technology. I like
+                figuring out how websites and apps work, and I'm always looking
+                for new things to learn.
+              </p>
+            </article>
+            <article class="card glass reveal">
+              <h3><i class="fa-solid fa-laptop-code"></i> What I enjoy</h3>
+              <p>
+                I'm interested in technology and programming, and especially in
+                web development. I enjoy turning ideas into pages and tools that
+                people can actually use.
+              </p>
+            </article>
+            <article class="card glass reveal">
+              <h3><i class="fa-solid fa-seedling"></i> Always learning</h3>
+              <p>
+                I'm working on improving my technical skills one project at a
+                time, and I want to build digital solutions that are simple,
+                useful, and well designed.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education">
+        <h2 class="reveal">Education</h2>
+        <div class="two">
+          <ol class="timeline" id="eduList"></ol>
+          <div class="frame glass square reveal tilt">
+            <img
+              src="images/education.png"
+              alt="Stanley Carl Navarro, education showcase"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <h2 class="reveal">Skills</h2>
+        <div class="grid" id="skillGrid"></div>
+      </section>
+
+      <!-- PROJECTS (edit the PROJECTS array in script.js) -->
+      <section id="projects">
+        <h2 class="reveal">Projects</h2>
+        <p class="section-lead reveal">
+          A few things I have made so far, from web pages to brand and photo
+          work.
+        </p>
+        <div class="grid" id="projectGrid"></div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <h2 class="reveal">Contact</h2>
+        <div class="contact-wrap">
+          <form class="contact-form card glass reveal" id="contactForm" novalidate>
+            <label for="cName">Full Name</label>
+            <input id="cName" name="name" type="text" autocomplete="name" placeholder="Your full name" required aria-describedby="err-name" />
+            <p class="field-err" id="err-name" role="alert"></p>
+            <label for="cEmail">Email Address</label>
+            <input id="cEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="err-email" />
+            <p class="field-err" id="err-email" role="alert"></p>
+            <label for="cSubject">Subject</label>
+            <input id="cSubject" name="subject" type="text" placeholder="What is this about?" required aria-describedby="err-subject" />
+            <p class="field-err" id="err-subject" role="alert"></p>
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="message" rows="5" placeholder="Write your message here…" required aria-describedby="err-message"></textarea>
+            <p class="field-err" id="err-message" role="alert"></p>
+            <button type="submit" class="btn primary">Send Message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+          <div class="contact-grid" id="contactList"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="foot">
+      <p class="copy">
+        <img src="images/logo.png" alt="" /> &copy;
+        <span id="year">2026</span> Stanley Carl Navarro
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
